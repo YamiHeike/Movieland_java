@@ -78,6 +78,10 @@ Movieland can be run either **locally** using Gradle or **containerized** using 
    ```bash
    docker-compose down
    ```
+   
+### 3. Running with Kubernetes
+
+Movieland can also be deployedn on a Kubernetes cluster. This setup demonstrates use of **Deployments**, **Services**, **PersistentVolumeClaims** and **replica sets** for MongoDB. 
 
 ## API Documentation
 
