@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: movieland
+spec:
+  replicas: 1 # adjust according to needs
+  selector:
+    matchLabels:
+      app: movieland
+  template:
+    metadata:
+      labels:
+        app: movieland
+    spec:
+      containers:
+        - name: movieland
+          image: yamiheike/movieland:1.0
+          ports:
+            - containerPort: 8080
+          env:
+            - name: MONGODB_URL
+              value: mongodb://mongo-svc:27017/movieland
